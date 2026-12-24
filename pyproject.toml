@@ -1,7 +1,7 @@
 [project]
 name = "expengine"
 version = "0.1.0"
-description = "Add your description here"
+description = "A/B testing methods built from scrats: CUPED, sequential testing, Srm checks and uplift modeling on Criteo's randomized dataset."
 readme = "README.md"
 authors = [
     { name = "Ashesh Bhattarai", email = "abhatta8@rockets.utoledo.edu" }
@@ -19,8 +19,7 @@ dependencies = [
     "statsmodels>=0.15.0",
 ]
 
-[project.scripts]
-expengine = "expengine:main"
+
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
