@@ -1,7 +1,7 @@
 [project]
 name = "expengine"
 version = "0.1.0"
-description = "A/B testing methods built from scrats: CUPED, sequential testing, Srm checks and uplift modeling on Criteo's randomized dataset."
+description = "A/B testing methods built from scratch: CUPED, sequential testing, SRM checks and uplift modeling on Criteo's randomized dataset."
 readme = "README.md"
 authors = [
     { name = "Ashesh Bhattarai", email = "abhatta8@rockets.utoledo.edu" }
